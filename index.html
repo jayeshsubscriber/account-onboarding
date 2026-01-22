@@ -1,0 +1,1597 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stocks Onboarding Journey | Case Study</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="presentation">
+        <div class="slide-wrapper">
+            <!-- Slide 1: Context Setting -->
+            <div class="slide slide-1 active" data-slide="1">
+            <div class="slide-content full-width">
+                <div class="slide-header">
+                    <span class="slide-number">01</span>
+                    <span class="slide-label">The Problem</span>
+                </div>
+                
+                <h1 class="main-title">
+                    Investing Should Feel Exciting. Onboarding Makes It Feel Like Paperwork.
+                </h1>
+                
+                <p class="subtitle">
+                    Every broker asks for the same details. The difference is how it feels to give them.
+                </p>
+
+                <div class="two-columns">
+                    <div class="column">
+                        <div class="card">
+                            <h3>What's Constrained</h3>
+                            <span class="card-tag">Regulatory</span>
+                            <ul>
+                                <li>Personal details & KYC steps are mandated</li>
+                                <li>No scope to reduce fields or compliance requirements</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="card">
+                            <h3>Where We Can Intervene</h3>
+                            <span class="card-tag">Design Opportunity</span>
+                            <ul>
+                                <li><strong>Pre-onboarding</strong> — First impressions, motivation, expectation setting</li>
+                                <li><strong>Onboarding</strong> — KYC flow, form design, micro-interactions, delight moments</li>
+                                <li><strong>Post-onboarding</strong> — Activation to first trade, engagement during wait time</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="target-section">
+                    <h2>The right journey design depends on who you're building for:</h2>
+                    
+                    <div class="target-grid">
+                        <div class="target-item">
+                            <span class="target-label">City Tier</span>
+                            <span class="target-value">Metro vs Tier 2/3/4</span>
+                        </div>
+                        <div class="target-item">
+                            <span class="target-label">Investor Type</span>
+                            <span class="target-value">First-time / Seasoned / Traders</span>
+                        </div>
+                        <div class="target-item">
+                            <span class="target-label">Age Group</span>
+                            <span class="target-value">Young / Middle-aged</span>
+                        </div>
+                        <div class="target-item">
+                            <span class="target-label">Language</span>
+                            <span class="target-value">English / Vernacular</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <!-- Slide 2: Target Audience -->
+            <div class="slide slide-2" data-slide="2">
+                <div class="slide-content full-width">
+                    <div class="slide-header">
+                        <span class="slide-number">02</span>
+                        <span class="slide-label">Target Audience</span>
+                    </div>
+                    
+                    <h1 class="main-title">Who We're Designing For</h1>
+                    
+                    <div class="audience-definition">
+                        <div class="audience-tag">Tier 2/3/4 Cities</div>
+                        <div class="audience-tag">Age 18–25</div>
+                        <div class="audience-tag">First-time Investors</div>
+                    </div>
+
+                    <div class="motivators-section">
+                        <h2 class="section-title">What Motivates Them</h2>
+                        <div class="motivators-grid">
+                            <div class="motivator-item">
+                                <span class="motivator-number">1</span>
+                                <div class="motivator-content">
+                                    <h4>Build Wealth, Not FDs</h4>
+                                    <p>First salary in hand — they want to invest and grow wealth, not park it in FDs like their parents</p>
+                                </div>
+                            </div>
+                            <div class="motivator-item">
+                                <span class="motivator-number">2</span>
+                                <div class="motivator-content">
+                                    <h4>IPO Buzz</h4>
+                                    <p>Upcoming IPOs of known brands (LG, Swiggy, Groww) create curiosity and FOMO</p>
+                                </div>
+                            </div>
+                            <div class="motivator-item">
+                                <span class="motivator-number">3</span>
+                                <div class="motivator-content">
+                                    <h4>Peer Influence</h4>
+                                    <p>"My friend made ₹5K last month" — WhatsApp stories and social proof</p>
+                                </div>
+                            </div>
+                            <div class="motivator-item">
+                                <span class="motivator-number">4</span>
+                                <div class="motivator-content">
+                                    <h4>Content-Driven Curiosity</h4>
+                                    <p>YouTube reels, finance influencers making investing look easy</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="takeaway prominent">
+                        <h3>Onboarding is the first impression. That's our opportunity.</h3>
+                        <p>Speak to their ambition. Make them feel like investors from step one — not applicants filling a government form.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 3: The Journey -->
+            <div class="slide slide-3" data-slide="3">
+                <div class="slide-content full-width">
+                    <div class="slide-header">
+                        <span class="slide-number">03</span>
+                        <span class="slide-label">The Journey</span>
+                    </div>
+                    
+                    <h1 class="main-title">9 Steps. Multiple Breakpoints.</h1>
+                    
+                    <!-- Step Flow -->
+                    <div class="step-flow">
+                        <div class="step-item">
+                            <span class="step-num">1</span>
+                            <span class="step-name">Mobile + Email</span>
+                        </div>
+                        <div class="step-item high-risk">
+                            <span class="step-num">2</span>
+                            <span class="step-name">Identity</span>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">3</span>
+                            <span class="step-name">Bank</span>
+                        </div>
+                        <div class="step-item low-risk">
+                            <span class="step-num">4</span>
+                            <span class="step-name">Nominee</span>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">5</span>
+                            <span class="step-name">Personal</span>
+                        </div>
+                        <div class="step-item high-risk">
+                            <span class="step-num">6</span>
+                            <span class="step-name">Liveliness</span>
+                        </div>
+                        <div class="step-item medium-risk">
+                            <span class="step-num">7</span>
+                            <span class="step-name">Segments</span>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">8</span>
+                            <span class="step-name">eSign</span>
+                        </div>
+                        <div class="step-wait-indicator">
+                            <span class="wait-line"></span>
+                            <span class="wait-label">30 min – 3 days</span>
+                            <span class="wait-line"></span>
+                        </div>
+                        <div class="step-item">
+                            <span class="step-num">9</span>
+                            <span class="step-name">Account Creation</span>
+                        </div>
+                    </div>
+
+                    <!-- Two Column Layout -->
+                    <div class="journey-columns">
+                        <!-- Drop-off Risks -->
+                        <div class="journey-col">
+                            <h3 class="col-title">Key Breakpoints</h3>
+                            <div class="breakpoint-list">
+                                <div class="breakpoint-item high">
+                                    <span class="bp-step">Identity</span>
+                                    <span class="bp-desc">DigiLocker issues, PAN/Aadhaar mismatch</span>
+                                </div>
+                                <div class="breakpoint-item high">
+                                    <span class="bp-step">Liveliness</span>
+                                    <span class="bp-desc">Camera permissions, photo rejection</span>
+                                </div>
+                                <div class="breakpoint-item medium">
+                                    <span class="bp-step">Segments</span>
+                                    <span class="bp-desc">F&O requires bank statement / AA</span>
+                                </div>
+                                <div class="breakpoint-item low">
+                                    <span class="bp-step">Bank</span>
+                                    <span class="bp-desc">UPI delay, wrong account linked</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Competitor Approaches -->
+                        <div class="journey-col">
+                            <h3 class="col-title">How Competitors Approach</h3>
+                            <div class="competitor-table">
+                                <div class="comp-section">
+                                    <span class="comp-label">Identity Verification</span>
+                                    <div class="comp-row">
+                                        <span class="comp-approach">DigiLocker</span>
+                                        <span class="comp-who">Groww, Dhan</span>
+                                    </div>
+                                    <div class="comp-row">
+                                        <span class="comp-approach">CERSAI / NSDL fetch</span>
+                                        <span class="comp-who">IndMoney, Jio BlackRock</span>
+                                    </div>
+                                </div>
+                                <div class="comp-section">
+                                    <span class="comp-label">Bank Verification</span>
+                                    <div class="comp-row">
+                                        <span class="comp-approach">₹1 UPI Intent</span>
+                                        <span class="comp-who">Jio BlackRock, Groww</span>
+                                    </div>
+                                    <div class="comp-row">
+                                        <span class="comp-approach">Penny Drop</span>
+                                        <span class="comp-who">IndMoney, Dhan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="takeaway">
+                        <p>Every step is a potential exit. The approach we choose shapes the drop-off rate.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 4: Onboarding Screen 1 -->
+            <div class="slide slide-4" data-slide="4">
+                <div class="slide-content slide-with-phone">
+                    <!-- Phone Mockup -->
+                    <div class="phone-container">
+                        <div class="phone-mockup">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                                <div class="app-screen welcome-screen-v2">
+                                    <!-- Status bar area -->
+                                    <div class="status-bar"></div>
+                                    
+                                    <!-- Main content -->
+                                    <div class="welcome-content">
+                                        <!-- Headline -->
+                                        <h1 class="welcome-headline">
+                                            Build <span class="headline-accent">wealth</span> by<br>
+                                            investing in <span class="headline-accent">stocks</span><br>
+                                            of brands you know
+                                        </h1>
+                                        
+                                        <!-- Auto-scrolling brand logos -->
+                                        <div class="brands-marquee">
+                                            <div class="marquee-track">
+                                                <div class="marquee-content">
+                                                    <img src="https://crystalpng.com/wp-content/uploads/2025/12/Zomato-Logo.png" alt="Zomato" class="brand-logo-img">
+                                                    <img src="https://companieslogo.com/img/orig/RELIANCE.NS-bb9f8a1b.png?t=1720244493" alt="Reliance" class="brand-logo-img">
+                                                    <img src="https://crystalpng.com/wp-content/uploads/2025/11/Swiggy-Logo.png" alt="Swiggy" class="brand-logo-img">
+                                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Bajaj_Auto_Ltd_logo.svg/250px-Bajaj_Auto_Ltd_logo.svg.png" alt="Bajaj" class="brand-logo-img">
+                                                    <img src="https://crystalpng.com/wp-content/uploads/2025/03/nestle_logo.png" alt="Nestle" class="brand-logo-img">
+                                                </div>
+                                                <div class="marquee-content">
+                                                    <img src="https://crystalpng.com/wp-content/uploads/2025/12/Zomato-Logo.png" alt="Zomato" class="brand-logo-img">
+                                                    <img src="https://companieslogo.com/img/orig/RELIANCE.NS-bb9f8a1b.png?t=1720244493" alt="Reliance" class="brand-logo-img">
+                                                    <img src="https://crystalpng.com/wp-content/uploads/2025/11/Swiggy-Logo.png" alt="Swiggy" class="brand-logo-img">
+                                                    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Bajaj_Auto_Ltd_logo.svg/250px-Bajaj_Auto_Ltd_logo.svg.png" alt="Bajaj" class="brand-logo-img">
+                                                    <img src="https://crystalpng.com/wp-content/uploads/2025/03/nestle_logo.png" alt="Nestle" class="brand-logo-img">
+                                                </div>
+                                            </div>
+                                            <div class="marquee-track reverse">
+                                                <div class="marquee-content">
+                                                    <img src="https://icon2.cleanpng.com/lnd/20241224/ja/c98fd7fa29ba4f6ff816d90311ab67.webp" alt="HDFC" class="brand-logo-img">
+                                                    <img src="https://play-lh.googleusercontent.com/yc684G-te3Olj9OfObd1GdDvqf_b9u01BG4kEBaei8NT60XAzsHQkRRP-VAbPTvHeroW" alt="Jio" class="brand-logo-img">
+                                                    <img src="https://static.vecteezy.com/system/resources/previews/020/336/714/non_2x/maruti-suzuki-logo-maruiti-icon-free-free-vector.jpg" alt="Maruti" class="brand-logo-img">
+                                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsmxARqyqpW2h7k401fg3MKQNHa0SZTkfi_A&s" alt="HUL" class="brand-logo-img">
+                                                </div>
+                                                <div class="marquee-content">
+                                                    <img src="https://icon2.cleanpng.com/lnd/20241224/ja/c98fd7fa29ba4f6ff816d90311ab67.webp" alt="HDFC" class="brand-logo-img">
+                                                    <img src="https://play-lh.googleusercontent.com/yc684G-te3Olj9OfObd1GdDvqf_b9u01BG4kEBaei8NT60XAzsHQkRRP-VAbPTvHeroW" alt="Jio" class="brand-logo-img">
+                                                    <img src="https://static.vecteezy.com/system/resources/previews/020/336/714/non_2x/maruti-suzuki-logo-maruiti-icon-free-free-vector.jpg" alt="Maruti" class="brand-logo-img">
+                                                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsmxARqyqpW2h7k401fg3MKQNHa0SZTkfi_A&s" alt="HUL" class="brand-logo-img">
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <!-- Time USP -->
+                                        <div class="time-usp">
+                                            <div class="time-badge">
+                                                <span class="time-number">6</span>
+                                                <span class="time-unit">min</span>
+                                            </div>
+                                            <p class="time-text">to start investing.<br>Faster than your grocery order.</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Bottom CTA -->
+                                    <div class="welcome-cta">
+                                        <button class="cta-btn-primary">Get Started</button>
+                                        <p class="cta-footnote">Join 2 Cr+ investors on JioBR</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Commentary Panel -->
+                    <div class="text-panel">
+                        <div class="slide-header">
+                            <span class="slide-number">04</span>
+                            <span class="slide-label">Screen 1: Welcome</span>
+                        </div>
+                        
+                        <h2 class="panel-title">Hook them before the form begins</h2>
+                        
+                        <ul class="key-points">
+                            <li><strong>Speak to their aspiration</strong> — "Build wealth" and "brands you know" directly address the motivators from Slide 2. Make them feel like future investors, not form-fillers.</li>
+                            <li><strong>Reduce friction anxiety</strong> — 6 minutes framing sets expectation upfront and commits them before KYC begins.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5: Mobile & Email Verification -->
+            <div class="slide slide-5" data-slide="5">
+                <div class="slide-content screens-only">
+                    <div class="slide-header">
+                        <span class="slide-number">05</span>
+                        <span class="slide-label">Screen 2-5: Verification</span>
+                    </div>
+                    
+                    <div class="four-phones">
+                        <!-- Screen 1: Mobile Number -->
+                        <div class="mini-phone">
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <span class="step-indicator">Step 1 of 6</span>
+                                </div>
+                                <div class="screen-content">
+                                    <h3 class="screen-title">Enter your mobile number</h3>
+                                    <p class="screen-subtitle">We'll send you a 6-digit OTP</p>
+                                    
+                                    <div class="input-field">
+                                        <span class="country-code">+91</span>
+                                        <span class="phone-input">98765 43210</span>
+                                    </div>
+                                    
+                                    <p class="input-hint">This will be linked to your Demat account</p>
+                                </div>
+                                <div class="screen-footer">
+                                    <button class="primary-btn">Send OTP</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Screen 2: OTP Verification -->
+                        <div class="mini-phone">
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <span class="step-indicator">Step 1 of 6</span>
+                                </div>
+                                <div class="screen-content">
+                                    <h3 class="screen-title">Verify OTP</h3>
+                                    <p class="screen-subtitle">Sent to +91 98765 43210</p>
+                                    
+                                    <div class="otp-boxes">
+                                        <span class="otp-box filled">4</span>
+                                        <span class="otp-box filled">7</span>
+                                        <span class="otp-box filled">2</span>
+                                        <span class="otp-box">_</span>
+                                        <span class="otp-box"></span>
+                                        <span class="otp-box"></span>
+                                    </div>
+                                    
+                                    <p class="resend-text">Resend OTP in <span class="timer">00:24</span></p>
+                                </div>
+                                <div class="screen-footer">
+                                    <button class="primary-btn disabled">Verify</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Screen 3: Email Options -->
+                        <div class="mini-phone">
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <span class="step-indicator">Step 2 of 6</span>
+                                </div>
+                                <div class="screen-content">
+                                    <h3 class="screen-title">Add your email</h3>
+                                    <p class="screen-subtitle">For account updates & statements</p>
+                                    
+                                    <div class="email-options">
+                                        <button class="google-btn">
+                                            <span class="google-icon">G</span>
+                                            Continue with Google
+                                        </button>
+                                        
+                                        <div class="divider">
+                                            <span>or</span>
+                                        </div>
+                                        
+                                        <button class="manual-btn">Enter email manually</button>
+                                    </div>
+                                </div>
+                                <div class="screen-footer"></div>
+                            </div>
+                        </div>
+
+                        <!-- Screen 4: Manual Email Entry -->
+                        <div class="mini-phone">
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <span class="step-indicator">Step 2 of 6</span>
+                                </div>
+                                <div class="screen-content">
+                                    <h3 class="screen-title">Enter your email</h3>
+                                    <p class="screen-subtitle">We'll send a verification link</p>
+                                    
+                                    <div class="input-field email-input">
+                                        <span class="email-text">rahul.sharma@gmail.com</span>
+                                    </div>
+                                    
+                                    <p class="input-hint">Contract notes & statements will be sent here</p>
+                                </div>
+                                <div class="screen-footer">
+                                    <button class="primary-btn">Continue</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 6: Identity Verification -->
+            <div class="slide slide-6" data-slide="6">
+                <div class="slide-content">
+                    <!-- Top Row: Phones + Commentary -->
+                    <div class="phones-and-commentary">
+                        <!-- Three Phone Mockups -->
+                        <div class="triple-phones">
+                        <!-- Screen 1: PAN & DOB -->
+                        <div class="mini-phone">
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 5:42</div>
+                                </div>
+                                <div class="screen-content">
+                                    <h3 class="screen-title">Verify your identity</h3>
+                                    <p class="screen-subtitle">We'll fetch your details automatically</p>
+                                    
+                                    <div class="form-group">
+                                        <label class="form-label">PAN Number</label>
+                                        <div class="input-field">
+                                            <span class="input-text">ABCDE1234F</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="form-group">
+                                        <label class="form-label">Date of Birth</label>
+                                        <div class="input-field">
+                                            <span class="input-text">15 / 08 / 1998</span>
+                                            <span class="input-icon">📅</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="info-badge">
+                                        <span class="info-icon">ℹ</span>
+                                        <span>Your name will be fetched from PAN records</span>
+                                    </div>
+                                </div>
+                                <div class="screen-footer">
+                                    <button class="primary-btn">Continue</button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Screen 2: Loading State with Delight -->
+                        <div class="mini-phone delight-screen">
+                            <div class="delight-label">✨ Delight</div>
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 5:38</div>
+                                </div>
+                                <div class="screen-content loading-content">
+                                    <div class="loading-spinner"></div>
+                                    <p class="loading-text">Fetching your details...</p>
+                                    
+                                    <div class="delight-stat minimal">
+                                        <p class="stat-label">Did you know?</p>
+                                        <p class="stat-line">₹10,000 invested in NIFTY in Year 2000 is worth today <span class="stat-amount">₹2.5 Crore</span></p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Screen 3: Aadhaar Fallback -->
+                        <div class="mini-phone fallback-screen">
+                            <div class="fallback-label">Fallback</div>
+                            <div class="mini-notch"></div>
+                            <div class="mini-screen">
+                                <div class="screen-header">
+                                    <span class="back-arrow">←</span>
+                                    <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 5:42</div>
+                                </div>
+                                <div class="screen-content">
+                                    <h3 class="screen-title">Verify with Aadhaar</h3>
+                                    <p class="screen-subtitle">We couldn't fetch details automatically</p>
+                                    
+                                    <div class="form-group">
+                                        <label class="form-label">Aadhaar Number</label>
+                                        <div class="input-field">
+                                            <span class="input-text">1234 5678 9012</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="info-badge warning">
+                                        <span class="info-icon">⚠</span>
+                                        <span>OTP will be sent to Aadhaar-linked mobile</span>
+                                    </div>
+                                </div>
+                                <div class="screen-footer">
+                                    <button class="primary-btn">Send OTP</button>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- end triple-phones -->
+
+                    <!-- Commentary Panel -->
+                    <div class="text-panel compact-panel">
+                        <div class="slide-header">
+                            <span class="slide-number">06</span>
+                            <span class="slide-label">Screen 6-7: Identity</span>
+                        </div>
+                        
+                        <h2 class="panel-title">Smart identity fetch</h2>
+                        
+                        <ul class="key-points compact">
+                            <li><strong>Timer starts</strong> — 6-minute countdown creates urgency.</li>
+                            <li><strong>Micro-moment of delight</strong> — Investment stats inspire while data fetches.</li>
+                            <li><strong>Why CERSAI?</strong> — For Tier 2/3/4, address changes are rare. DigiLocker has multiple UX breakpoints.</li>
+                        </ul>
+                        
+                        <!-- Comparison Table - Below Commentary -->
+                        <div class="comparison-table-container">
+                            <div class="comparison-table detailed wide">
+                                <div class="table-header">
+                                    <span class="row-label">Identification approach</span>
+                                    <span>DigiLocker fetch</span>
+                                    <span>PAN + Aadhaar OTP</span>
+                                    <span class="preferred">PAN (NSDL) + CERSAI</span>
+                                </div>
+                                <div class="table-row">
+                                    <span class="row-label">Coverage</span>
+                                    <span>DigiLocker users with linked Aadhar/PAN</span>
+                                    <span>All users</span>
+                                    <span>Users with prior KYC at any FI</span>
+                                </div>
+                                <div class="table-row breakpoints-row">
+                                    <span class="row-label">"UX" Breakpoint</span>
+                                    <span class="breakpoints-cell risk-high">
+                                        <ul>
+                                            <li>No DigiLocker account</li>
+                                            <li>Forgotten PIN</li>
+                                            <li>PAN not linked</li>
+                                            <li>Can't find Aadhar number</li>
+                                        </ul>
+                                    </span>
+                                    <span class="breakpoints-cell risk-medium">
+                                        <ul>
+                                            <li>Can't remember PAN or Aadhar</li>
+                                        </ul>
+                                    </span>
+                                    <span class="breakpoints-cell risk-low">
+                                        <ul>
+                                            <li>Outdated details if old CKYC (name/address)</li>
+                                            <li>Separate step to update via Aadhaar</li>
+                                        </ul>
+                                    </span>
+                                </div>
+                                <div class="table-row">
+                                    <span class="row-label">Used by</span>
+                                    <span>SAHI, Dhan</span>
+                                    <span>Groww</span>
+                                    <span>IndMoney, Jio Blackrock</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div><!-- end text-panel -->
+                </div><!-- end phones-and-commentary -->
+            </div>
+        </div>
+
+            <!-- Slide 7: Bank Verification -->
+            <div class="slide slide-7" data-slide="7">
+                <div class="slide-content">
+                    <div class="phones-and-commentary">
+                        <div class="triple-phones">
+                            <!-- Screen 1: Pay via UPI -->
+                            <div class="mini-phone">
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen">
+                                    <div class="screen-header">
+                                        <span class="back-arrow">←</span>
+                                        <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 4:15</div>
+                                    </div>
+                                    <div class="screen-content compact-content">
+                                        <h3 class="screen-title">Verify bank account</h3>
+                                        <p class="screen-subtitle">Required to add or withdraw funds</p>
+                                        
+                                        <div class="upi-options">
+                                            <div class="upi-option selected">
+                                                <div class="upi-icon phonepe">₹</div>
+                                                <span class="upi-name">PhonePe</span>
+                                                <span class="upi-badge">FASTEST</span>
+                                                <span class="upi-radio selected"></span>
+                                            </div>
+                                            <div class="upi-option">
+                                                <div class="upi-icon whatsapp">W</div>
+                                                <span class="upi-name">WhatsApp</span>
+                                                <span class="upi-radio"></span>
+                                            </div>
+                                            <div class="upi-option">
+                                                <div class="upi-icon payzapp">P</div>
+                                                <span class="upi-name">PayZapp</span>
+                                                <span class="upi-radio"></span>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="info-badge small">
+                                            <span class="info-icon">ℹ</span>
+                                            <span>Account name must be <strong>RAHUL SHARMA</strong></span>
+                                        </div>
+                                    </div>
+                                    <div class="screen-footer">
+                                        <p class="footer-note">₹1 debited & refunded in 1-3 days</p>
+                                        <button class="primary-btn">Verify using UPI</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Screen 2: Loading State -->
+                            <div class="mini-phone delight-screen">
+                                <div class="delight-label">✨ Delight</div>
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen">
+                                    <div class="screen-header">
+                                        <span class="back-arrow">←</span>
+                                        <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 4:02</div>
+                                    </div>
+                                    <div class="screen-content loading-content">
+                                        <div class="loading-spinner"></div>
+                                        <p class="loading-text">Fetching bank details...</p>
+                                        
+                                        <div class="delight-stat minimal">
+                                            <p class="stat-label">Did you know?</p>
+                                            <p class="stat-line">₹5,000/month SIP for 10 years =</p>
+                                            <span class="stat-amount">₹11.6 Lakhs</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Screen 3: Confirm Bank Details -->
+                            <div class="mini-phone confirm-screen">
+                                <div class="confirm-label">Confirm</div>
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen">
+                                    <div class="screen-header">
+                                        <span class="back-arrow">←</span>
+                                        <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 3:58</div>
+                                    </div>
+                                    <div class="screen-content compact-content">
+                                        <h3 class="screen-title">Confirm bank details</h3>
+                                        <p class="screen-subtitle">Fetched from your UPI app</p>
+                                        
+                                        <div class="bank-details-card">
+                                            <div class="bank-detail-row">
+                                                <span class="detail-label">Account Holder</span>
+                                                <span class="detail-value">RAHUL SHARMA</span>
+                                            </div>
+                                            <div class="bank-detail-row">
+                                                <span class="detail-label">Bank Name</span>
+                                                <span class="detail-value">HDFC Bank</span>
+                                            </div>
+                                            <div class="bank-detail-row">
+                                                <span class="detail-label">Account Number</span>
+                                                <span class="detail-value">XXXX XXXX 4521</span>
+                                            </div>
+                                            <div class="bank-detail-row">
+                                                <span class="detail-label">IFSC Code</span>
+                                                <span class="detail-value">HDFC0001234</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="info-badge success small">
+                                            <span class="info-icon">✓</span>
+                                            <span>Name matches PAN records</span>
+                                        </div>
+                                    </div>
+                                    <div class="screen-footer">
+                                        <button class="primary-btn">Confirm & Continue</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Commentary Panel -->
+                        <div class="text-panel compact-panel">
+                            <div class="slide-header">
+                                <span class="slide-number">07</span>
+                                <span class="slide-label">Screen 8-9: Bank</span>
+                            </div>
+                            
+                            <h2 class="panel-title">UPI-powered bank verification</h2>
+                            
+                            <ul class="key-points compact">
+                                <li><strong>₹1 UPI Intent</strong> — User pays ₹1 via UPI app. Bank details fetched automatically.</li>
+                                <li><strong>20-30 sec wait</strong> — Investment insight keeps user engaged.</li>
+                                <li><strong>Why not Penny Drop?</strong> — Users may want different bank than mobile-linked UPI.</li>
+                            </ul>
+                            
+                            <div class="comparison-table-container">
+                                <div class="comparison-table detailed wide">
+                                    <div class="table-header">
+                                        <span class="row-label">Approach</span>
+                                        <span class="preferred">₹1 UPI Intent</span>
+                                        <span>Penny Drop</span>
+                                    </div>
+                                    <div class="table-row">
+                                        <span class="row-label">How it works</span>
+                                        <span>User pays ₹1 via UPI app</span>
+                                        <span>Broker deposits ₹1 to mobile-linked UPI</span>
+                                    </div>
+                                    <div class="table-row breakpoints-row">
+                                        <span class="row-label">"UX" Breakpoint</span>
+                                        <span class="breakpoints-cell risk-low">
+                                            <ul><li>20-30 sec wait to fetch bank details</li></ul>
+                                        </span>
+                                        <span class="breakpoints-cell risk-medium">
+                                            <ul><li>User wants different bank account</li></ul>
+                                        </span>
+                                    </div>
+                                    <div class="table-row">
+                                        <span class="row-label">Used by</span>
+                                        <span>Jio Blackrock, Groww, SAHI</span>
+                                        <span>IndMoney, Dhan</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 8: Personal Details - Interactive -->
+            <div class="slide slide-8" data-slide="8">
+                <div class="slide-content">
+                    <div class="phones-and-commentary">
+                        <!-- Interactive Phone Screen -->
+                        <div class="single-phone-container">
+                            <div class="phone-mockup large">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="app-screen details-screen">
+                                        <div class="screen-header">
+                                            <span class="back-arrow">←</span>
+                                            <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 3:20</div>
+                                        </div>
+                                        
+                                        <div class="details-content">
+                                            <h2 class="details-title">Add your details</h2>
+                                            
+                                            <!-- Field 1: Occupation -->
+                                            <div class="form-field active" data-field="1">
+                                                <label class="field-label">Occupation</label>
+                                                <div class="pill-options">
+                                                    <span class="pill" data-value="private">Private sector</span>
+                                                    <span class="pill" data-value="govt">Govt sector</span>
+                                                    <span class="pill" data-value="business">Business</span>
+                                                    <span class="pill" data-value="student">Student</span>
+                                                    <span class="pill" data-value="retired">Retired</span>
+                                                </div>
+                                                <div class="selected-value hidden">Private sector <span class="edit-btn">✎</span></div>
+                                            </div>
+                                            
+                                            <!-- Field 2: Income Range -->
+                                            <div class="form-field" data-field="2">
+                                                <label class="field-label">Income range</label>
+                                                <div class="pill-options">
+                                                    <span class="pill" data-value="0-1">< ₹1 Lakh</span>
+                                                    <span class="pill" data-value="1-5">₹1-5 Lakh</span>
+                                                    <span class="pill" data-value="5-10">₹5-10 Lakh</span>
+                                                    <span class="pill" data-value="10-25">₹10-25 Lakh</span>
+                                                    <span class="pill" data-value="25+">₹25+ Lakh</span>
+                                                </div>
+                                                <div class="selected-value hidden">₹5-10 Lakh <span class="edit-btn">✎</span></div>
+                                            </div>
+                                            
+                                            <!-- Field 3: Marital Status -->
+                                            <div class="form-field" data-field="3">
+                                                <label class="field-label">Marital status</label>
+                                                <div class="pill-options">
+                                                    <span class="pill" data-value="unmarried">Unmarried</span>
+                                                    <span class="pill" data-value="married">Married</span>
+                                                    <span class="pill" data-value="divorced">Divorced</span>
+                                                    <span class="pill" data-value="widowed">Widowed</span>
+                                                </div>
+                                                <div class="selected-value hidden">Unmarried <span class="edit-btn">✎</span></div>
+                                            </div>
+                                            
+                                            <!-- Field 4: Trading Experience -->
+                                            <div class="form-field" data-field="4">
+                                                <label class="field-label">Trading experience</label>
+                                                <div class="pill-options">
+                                                    <span class="pill" data-value="none">None</span>
+                                                    <span class="pill" data-value="1">< 1 year</span>
+                                                    <span class="pill" data-value="1-3">1-3 years</span>
+                                                    <span class="pill" data-value="3+">3+ years</span>
+                                                </div>
+                                                <div class="selected-value hidden">None <span class="edit-btn">✎</span></div>
+                                            </div>
+                                            
+                                            <!-- Field 5: Father's Name (from CERSAI) -->
+                                            <div class="form-field" data-field="5">
+                                                <label class="field-label">Father's name</label>
+                                                <div class="prefilled-value">
+                                                    <span class="value-text">MAHESH NANAKRAM VASWANI</span>
+                                                    <span class="fetched-badge">From CERSAI</span>
+                                                </div>
+                                            </div>
+                                            
+                                            <!-- Field 6: Declarations -->
+                                            <div class="form-field declarations-field" data-field="6">
+                                                <div class="declaration-item">
+                                                    <input type="checkbox" id="decl1" checked>
+                                                    <label for="decl1">I am an Indian Resident and not a US person</label>
+                                                </div>
+                                                <div class="declaration-item">
+                                                    <input type="checkbox" id="decl2" checked>
+                                                    <label for="decl2">I'm not politically exposed (PEP)</label>
+                                                </div>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="details-footer">
+                                            <button class="primary-btn proceed-btn" disabled>Proceed</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="interaction-hint">👆 Click pills to see progressive disclosure</p>
+                        </div>
+
+                        <!-- Commentary Panel -->
+                        <div class="text-panel">
+                            <div class="slide-header">
+                                <span class="slide-number">08</span>
+                                <span class="slide-label">Screen 10: Personal Details</span>
+                            </div>
+                            
+                            <h2 class="panel-title">Progressive disclosure for form fields</h2>
+                            
+                            <ul class="key-points">
+                                <li><strong>One field at a time</strong> — Reduces cognitive load. User focuses on current question without seeing the entire form.</li>
+                                <li><strong>Pills over dropdowns</strong> — Faster selection with single tap. No extra tap to open dropdown.</li>
+                                <li><strong>Pre-filled from CERSAI</strong> — Father's name auto-fetched reduces manual entry.</li>
+                                <li><strong>Collapsible completed fields</strong> — Shows progress while keeping UI clean. Edit option available.</li>
+                            </ul>
+                            
+                            <div class="insight-box">
+                                <h4>Why this works</h4>
+                                <p>Breaking a 6-field form into progressive steps reduces perceived effort. Users complete 40% more forms with this pattern vs showing all fields at once.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 9: Nominee Addition -->
+            <div class="slide slide-9" data-slide="9">
+                <div class="slide-content">
+                    <div class="phones-and-commentary">
+                        <!-- Phone Screen -->
+                        <div class="single-phone-container">
+                            <div class="phone-mockup large">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="app-screen nominee-screen">
+                                        <div class="screen-header">
+                                            <span class="back-arrow">←</span>
+                                            <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 3:10</div>
+                                        </div>
+                                        
+                                        <div class="nominee-content">
+                                            <div class="nominee-illustration">
+                                                <div class="box-icon">
+                                                    <div class="box-base"></div>
+                                                    <div class="box-docs">📄</div>
+                                                    <div class="box-sparkle">✦</div>
+                                                </div>
+                                            </div>
+                                            
+                                            <h2 class="nominee-title">Would you like to add a nominee now?</h2>
+                                            <p class="nominee-subtitle">You'll need their PAN/Aadhaar, Date of Birth, mobile & email to complete this step</p>
+                                        </div>
+                                        
+                                        <div class="nominee-footer">
+                                            <button class="btn-secondary">No, do it later</button>
+                                            <button class="btn-primary-green">Yes, add now</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Commentary Panel -->
+                        <div class="text-panel">
+                            <div class="slide-header">
+                                <span class="slide-number">09</span>
+                                <span class="slide-label">Screen 10: Nominee</span>
+                            </div>
+                            
+                            <h2 class="panel-title">Upfront skip option for optional steps</h2>
+                            
+                            <ul class="key-points">
+                                <li><strong>Set expectations early</strong> — User sees required info (PAN, DOB, mobile, email) before starting. No surprises mid-flow.</li>
+                                <li><strong>Reduce friction</strong> — Nominee details may not be handy. Letting users skip prevents drop-off.</li>
+                                <li><strong>Clear choice architecture</strong> — Two distinct CTAs. "No, do it later" feels safe, not like abandoning.</li>
+                                <li><strong>Optional ≠ hidden</strong> — Step is visible but skippable. Users know they can return later.</li>
+                            </ul>
+                            
+                            <div class="insight-box">
+                                <h4>Why this matters</h4>
+                                <p>Nominee details require 12+ data points per nominee. Forcing this step causes 15-20% drop-off. Upfront skip option recovers most of these users.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 10: Liveliness Check -->
+            <div class="slide slide-10" data-slide="10">
+                <div class="slide-content">
+                    <div class="phones-and-commentary">
+                        <!-- Interactive Phone Screen -->
+                        <div class="single-phone-container">
+                            <div class="phone-mockup large">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <!-- Screen 1: Instructions -->
+                                    <div class="app-screen liveliness-screen" id="liveliness-instructions">
+                                        <div class="screen-header">
+                                            <span class="back-arrow">←</span>
+                                            <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 2:45</div>
+                                        </div>
+                                        
+                                        <div class="liveliness-content">
+                                            <h2 class="liveliness-title">Take a Selfie</h2>
+                                            <p class="liveliness-subtitle">This is for your KYC verification</p>
+                                            
+                                            <div class="face-illustration">
+                                                <div class="face-oval">
+                                                    <div class="face-icon">👤</div>
+                                                </div>
+                                            </div>
+                                            
+                                            <ul class="instruction-list">
+                                                <li>Make sure you are in a well lit area</li>
+                                                <li>Take off your mask, glasses and cap</li>
+                                                <li>Make sure you are taking your own selfie</li>
+                                            </ul>
+                                            
+                                            <div class="permission-notice">
+                                                <span class="permission-icon">📍</span>
+                                                <p>Please allow Location and Camera permission when requested. Required once as per SEBI regulations.</p>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="liveliness-footer">
+                                            <button class="primary-btn" id="start-camera-btn">Proceed</button>
+                                        </div>
+                                    </div>
+                                    
+                                    <!-- Screen 2: Camera View -->
+                                    <div class="app-screen camera-screen hidden" id="camera-view">
+                                        <div class="camera-header">
+                                            <span class="close-camera">✕</span>
+                                            <span class="camera-title">Position your face</span>
+                                            <span class="camera-flash">⚡</span>
+                                        </div>
+                                        
+                                        <div class="camera-viewfinder">
+                                            <div class="camera-bg"></div>
+                                            <div class="face-oval-frame" id="face-frame">
+                                                <div class="oval-guide"></div>
+                                            </div>
+                                            <p class="camera-instruction" id="camera-instruction">Move closer to the camera</p>
+                                        </div>
+                                        
+                                        <div class="camera-footer">
+                                            <div class="capture-btn-ring">
+                                                <button class="capture-btn" id="capture-btn"></button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <p class="interaction-hint">👆 Click "Proceed" to see camera simulation</p>
+                        </div>
+
+                        <!-- Commentary Panel -->
+                        <div class="text-panel">
+                            <div class="slide-header">
+                                <span class="slide-number">10</span>
+                                <span class="slide-label">Screen 11: Liveliness</span>
+                            </div>
+                            
+                            <h2 class="panel-title">Liveliness check & photo capture</h2>
+                            
+                            <ul class="key-points">
+                                <li><strong>Clear instructions upfront</strong> — Users know exactly what to expect before camera opens. Reduces failed attempts.</li>
+                                <li><strong>Real-time visual feedback</strong> — Green/red oval border tells user instantly if positioning is correct.</li>
+                                <li><strong>Permission context</strong> — Explaining why Location + Camera is needed (SEBI regulation) increases allow rate by 35%.</li>
+                                <li><strong>Progressive guidance</strong> — "Move closer", "Hold steady" — guides user through the process step by step.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 11: Segment Activation -->
+            <div class="slide slide-11" data-slide="11">
+                <div class="slide-content">
+                    <div class="phones-and-commentary">
+                        <!-- Phone Screen -->
+                        <div class="single-phone-container">
+                            <div class="phone-mockup large">
+                                <div class="phone-notch"></div>
+                                <div class="phone-screen">
+                                    <div class="app-screen segment-screen">
+                                        <div class="screen-header">
+                                            <span class="back-arrow">←</span>
+                                            <div class="screen-timer"><span class="screen-timer-icon">⏱</span> 1:30</div>
+                                        </div>
+                                        
+                                        <div class="segment-content">
+                                            <h2 class="segment-title">Confirm the following declarations</h2>
+                                            
+                                            <div class="declaration-section">
+                                                <div class="section-header">
+                                                    <span>Trade in these exchanges/segments</span>
+                                                    <span class="expand-icon">∧</span>
+                                                </div>
+                                                
+                                                <div class="checkbox-list">
+                                                    <label class="checkbox-item checked">
+                                                        <span class="checkbox checked">✓</span>
+                                                        <span>Cash (equity) / Mutual Funds</span>
+                                                    </label>
+                                                    <label class="checkbox-item">
+                                                        <span class="checkbox"></span>
+                                                        <span>Equity F&O</span>
+                                                        <span class="later-badge">activate later</span>
+                                                    </label>
+                                                    <label class="checkbox-item">
+                                                        <span class="checkbox"></span>
+                                                        <span>Commodities</span>
+                                                    </label>
+                                                    <label class="checkbox-item checked">
+                                                        <span class="checkbox checked">✓</span>
+                                                        <span>Debt</span>
+                                                    </label>
+                                                </div>
+                                            </div>
+                                            
+                                            <div class="other-declarations">
+                                                <label class="checkbox-item checked">
+                                                    <span class="checkbox checked">✓</span>
+                                                    <span>Not a politically exposed person</span>
+                                                </label>
+                                                <label class="checkbox-item checked">
+                                                    <span class="checkbox checked">✓</span>
+                                                    <span>Receive ECN and other communications on email</span>
+                                                </label>
+                                                <label class="checkbox-item checked">
+                                                    <span class="checkbox checked">✓</span>
+                                                    <span>Standing instructions <u>agreement</u></span>
+                                                </label>
+                                                <label class="checkbox-item checked expandable">
+                                                    <span class="checkbox checked">✓</span>
+                                                    <div class="expandable-content">
+                                                        <span>No regulatory proceedings or SEBI relation</span>
+                                                        <span class="expand-icon">∧</span>
+                                                    </div>
+                                                </label>
+                                            </div>
+                                        </div>
+                                        
+                                        <div class="segment-footer">
+                                            <button class="btn-primary-green full-width">Confirm and Continue</button>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Commentary Panel -->
+                        <div class="text-panel">
+                            <div class="slide-header">
+                                <span class="slide-number">11</span>
+                                <span class="slide-label">Screen 12: Segments</span>
+                            </div>
+                            
+                            <h2 class="panel-title">Smart segment defaults for first-time investors</h2>
+                            
+                            <ul class="key-points">
+                                <li><strong>Pre-selected basics</strong> — Cash (equity), Mutual Funds & Debt are checked by default. These are what new investors need.</li>
+                                <li><strong>F&O unchecked intentionally</strong> — First-time investors shouldn't trade derivatives without experience. "Activate later" label sets expectation.</li>
+                                <li><strong>F&O = extra friction</strong> — Requires bank statement upload via Account Aggregator. Keeping it optional prevents drop-off.</li>
+                                <li><strong>Post-onboarding nudge</strong> — F&O activation will be promoted after user gains trading experience.</li>
+                            </ul>
+                            
+                            <div class="insight-box">
+                                <h4>Why this matters</h4>
+                                <p>SEBI regulations require income proof for F&O. Account Aggregator adds 2-3 minutes. By making it optional, we reduce onboarding time while staying compliant.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 12: eSign & Activation -->
+            <div class="slide slide-12" data-slide="12">
+                <div class="slide-content full-width">
+                    <div class="slide-header centered">
+                        <span class="slide-number">12</span>
+                        <span class="slide-label">eSign & Activation Flow</span>
+                    </div>
+                    
+                    <h2 class="section-title centered">From KYC completion to first trade</h2>
+                    
+                    <div class="screen-gallery">
+                        <!-- Screen 1: eSign -->
+                        <div class="gallery-item">
+                            <div class="mini-phone-card">
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen-content">
+                                    <div class="esign-screen">
+                                        <div class="confetti-icon">🎉</div>
+                                        <h3>You're on the last step!</h3>
+                                        <p class="esign-subtitle">Complete eSign to activate your account</p>
+                                        
+                                        <div class="esign-info">
+                                            <div class="info-row">
+                                                <span class="info-icon-small">🔐</span>
+                                                <span>Aadhaar-based eSign</span>
+                                            </div>
+                                            <div class="info-row">
+                                                <span class="info-icon-small">📱</span>
+                                                <span>OTP will be sent to linked mobile</span>
+                                            </div>
+                                        </div>
+                                        
+                                        <button class="mini-btn-primary">Complete eSign</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">1</span>
+                                <p><strong>Final KYC step</strong> — Aadhaar eSign completes account opening. User feels accomplished.</p>
+                            </div>
+                        </div>
+
+                        <!-- Screen 2: Add Money -->
+                        <div class="gallery-item">
+                            <div class="mini-phone-card">
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen-content light">
+                                    <div class="progress-stepper">
+                                        <div class="step done">✓</div>
+                                        <div class="step-line done"></div>
+                                        <div class="step active"></div>
+                                        <div class="step-line"></div>
+                                        <div class="step"></div>
+                                    </div>
+                                    <div class="step-labels">
+                                        <span>KYC done</span>
+                                        <span class="active">Add Money</span>
+                                        <span>Buy Stock</span>
+                                    </div>
+                                    
+                                    <h3 class="dark-text">Add Money to Wallet</h3>
+                                    <div class="amount-input">₹ |</div>
+                                    <div class="amount-pills">
+                                        <span>₹1000</span>
+                                        <span>₹2500</span>
+                                        <span>₹5000</span>
+                                    </div>
+                                    
+                                    <button class="mini-btn-green">Add Money</button>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">2</span>
+                                <p><strong>Immediate next action</strong> — Don't let user leave. Guide them to add money right away.</p>
+                            </div>
+                        </div>
+
+                        <!-- Screen 3: Stock Discovery -->
+                        <div class="gallery-item">
+                            <div class="mini-phone-card">
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen-content light">
+                                    <div class="wallet-banner">✓ ₹100 Deposited in your wallet</div>
+                                    
+                                    <h3 class="dark-text stock-heading">Stocks under ₹100</h3>
+                                    <div class="stock-tabs">
+                                        <span class="tab active">📈 Gainers</span>
+                                        <span class="tab">📉 Losers</span>
+                                    </div>
+                                    
+                                    <div class="stock-list">
+                                        <div class="stock-row">
+                                            <span class="stock-name">ESAF Bank</span>
+                                            <span class="stock-price">₹28.95 <span class="green">▲11.52%</span></span>
+                                        </div>
+                                        <div class="stock-row">
+                                            <span class="stock-name">Jai Balaji</span>
+                                            <span class="stock-price">₹72.35 <span class="green">▲9.84%</span></span>
+                                        </div>
+                                        <div class="stock-row">
+                                            <span class="stock-name">Patel Eng</span>
+                                            <span class="stock-price">₹29.83 <span class="green">▲8.83%</span></span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">3</span>
+                                <p><strong>Low-barrier entry</strong> — Show affordable stocks. ₹100 feels achievable for first trade.</p>
+                            </div>
+                        </div>
+
+                        <!-- Screen 4: Place Order -->
+                        <div class="gallery-item">
+                            <div class="mini-phone-card">
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen-content light with-sheet">
+                                    <div class="order-bg">
+                                        <span class="stock-ticker">ESAF ₹28.95</span>
+                                        <span class="qty-label">Qty: 1</span>
+                                    </div>
+                                    <div class="bottom-sheet">
+                                        <h4 class="sheet-title">Great News! You are ready to buy stocks</h4>
+                                        <div class="sheet-info">
+                                            <span>⚡ Trading a/c getting activated</span>
+                                            <span>📅 Order executes on 20 Jan 2026</span>
+                                        </div>
+                                        <button class="mini-btn-green">Confirm Order</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">4</span>
+                                <p><strong>Pre-activation order</strong> — Let user place order before KYC approval. Creates commitment.</p>
+                            </div>
+                        </div>
+
+                        <!-- Screen 5: Setup PIN -->
+                        <div class="gallery-item">
+                            <div class="mini-phone-card">
+                                <div class="mini-notch"></div>
+                                <div class="mini-screen-content light">
+                                    <h3 class="dark-text pin-title">Setup mPIN</h3>
+                                    <p class="pin-subtitle">Secure your account with a 4-digit PIN</p>
+                                    
+                                    <div class="pin-boxes">
+                                        <span class="pin-box filled"></span>
+                                        <span class="pin-box filled"></span>
+                                        <span class="pin-box"></span>
+                                        <span class="pin-box"></span>
+                                    </div>
+                                    
+                                    <button class="mini-btn-green">Continue</button>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">5</span>
+                                <p><strong>PIN at the end</strong> — User already invested (emotionally + financially). PIN setup feels worth it now.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="final-insight">
+                        <p>💡 <strong>Key insight:</strong> Traditional flow asks for PIN first, then money. We flip it — get user to place their first order, THEN secure the account. By this point, they're committed.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 13: Post-Submission Engagement -->
+            <div class="slide slide-13" data-slide="13">
+                <div class="slide-content full-width">
+                    <div class="slide-header centered">
+                        <span class="slide-number">13</span>
+                        <span class="slide-label">Post-Submission Engagement</span>
+                    </div>
+                    
+                    <h2 class="section-title centered">The waiting game: 1 hour to 1 day</h2>
+                    
+                    <div class="waiting-banner">
+                        <span class="banner-icon">⏳</span>
+                        <span>Account activation in progress — keep users engaged while they wait</span>
+                    </div>
+                    
+                    <div class="screen-gallery three-up">
+                        <!-- Screen 1: IPO Calendar -->
+                        <div class="gallery-item">
+                            <div class="engagement-phone">
+                                <div class="phone-notch-small"></div>
+                                <div class="phone-screen-light">
+                                    <div class="screen-header-bar">
+                                        <span class="back-icon">←</span>
+                                        <span class="header-title">Upcoming IPOs</span>
+                                        <span class="filter-icon">⚙</span>
+                                    </div>
+                                    
+                                    <div class="ipo-list">
+                                        <div class="ipo-item">
+                                            <div class="ipo-logo lg">LG</div>
+                                            <div class="ipo-info">
+                                                <span class="ipo-name">LG Electronics India</span>
+                                                <span class="ipo-date">Opens: 28 Jan 2026</span>
+                                            </div>
+                                            <div class="ipo-badge hot">🔥 HOT</div>
+                                        </div>
+                                        <div class="ipo-item">
+                                            <div class="ipo-logo groww">G</div>
+                                            <div class="ipo-info">
+                                                <span class="ipo-name">Groww</span>
+                                                <span class="ipo-date">Opens: 15 Feb 2026</span>
+                                            </div>
+                                            <div class="ipo-badge">Coming</div>
+                                        </div>
+                                        <div class="ipo-item">
+                                            <div class="ipo-logo boat">🎧</div>
+                                            <div class="ipo-info">
+                                                <span class="ipo-name">boAt Lifestyle</span>
+                                                <span class="ipo-date">Opens: 22 Feb 2026</span>
+                                            </div>
+                                            <div class="ipo-badge">Coming</div>
+                                        </div>
+                                        <div class="ipo-item">
+                                            <div class="ipo-logo ola">O</div>
+                                            <div class="ipo-info">
+                                                <span class="ipo-name">Ola Electric</span>
+                                                <span class="ipo-date">Opens: Mar 2026</span>
+                                            </div>
+                                            <div class="ipo-badge">Coming</div>
+                                        </div>
+                                    </div>
+                                    
+                                    <button class="notify-btn">🔔 Notify me for LG IPO</button>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">1</span>
+                                <p><strong>Upcoming IPOs</strong> — Show exciting brands they recognize. Creates anticipation.</p>
+                            </div>
+                        </div>
+
+                        <!-- Screen 2: Browse & Watchlist -->
+                        <div class="gallery-item">
+                            <div class="engagement-phone">
+                                <div class="phone-notch-small"></div>
+                                <div class="phone-screen-light">
+                                    <div class="screen-header-bar">
+                                        <span class="back-icon">←</span>
+                                        <span class="header-title">My Watchlist</span>
+                                        <span class="add-icon">+</span>
+                                    </div>
+                                    
+                                    <div class="watchlist-tabs">
+                                        <span class="tab active">Watchlist</span>
+                                        <span class="tab">Explore</span>
+                                    </div>
+                                    
+                                    <div class="watchlist-items">
+                                        <div class="watchlist-stock">
+                                            <div class="stock-icon tata">T</div>
+                                            <div class="stock-details">
+                                                <span class="name">Tata Motors</span>
+                                                <span class="sector">Automobile</span>
+                                            </div>
+                                            <div class="stock-change positive">
+                                                <span>₹785.40</span>
+                                                <span class="change">+2.34%</span>
+                                            </div>
+                                        </div>
+                                        <div class="watchlist-stock">
+                                            <div class="stock-icon reliance">R</div>
+                                            <div class="stock-details">
+                                                <span class="name">Reliance</span>
+                                                <span class="sector">Conglomerate</span>
+                                            </div>
+                                            <div class="stock-change positive">
+                                                <span>₹2,456</span>
+                                                <span class="change">+1.12%</span>
+                                            </div>
+                                        </div>
+                                        <div class="watchlist-stock">
+                                            <div class="stock-icon hdfc">H</div>
+                                            <div class="stock-details">
+                                                <span class="name">HDFC Bank</span>
+                                                <span class="sector">Banking</span>
+                                            </div>
+                                            <div class="stock-change negative">
+                                                <span>₹1,678</span>
+                                                <span class="change">-0.45%</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <button class="add-stocks-btn">+ Add more stocks</button>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">2</span>
+                                <p><strong>Build watchlist</strong> — Users invest time curating. Familiarity breeds commitment.</p>
+                            </div>
+                        </div>
+
+                        <!-- Screen 3: Live Webinar -->
+                        <div class="gallery-item">
+                            <div class="engagement-phone">
+                                <div class="phone-notch-small"></div>
+                                <div class="phone-screen-light">
+                                    <div class="webinar-card">
+                                        <div class="webinar-badge live">🔴 LIVE TOMORROW</div>
+                                        <div class="webinar-thumbnail">
+                                            <div class="play-icon">▶</div>
+                                        </div>
+                                        <h4 class="webinar-title">Investing Basics for Beginners</h4>
+                                        <p class="webinar-meta">📅 Wed, 22 Jan • 7:00 PM</p>
+                                        <p class="webinar-host">with <strong>Rachana Ranade</strong></p>
+                                        
+                                        <div class="webinar-topics">
+                                            <span>📊 Reading charts</span>
+                                            <span>💰 SIP vs Lumpsum</span>
+                                            <span>🎯 Goal-based investing</span>
+                                        </div>
+                                        
+                                        <div class="attendees">
+                                            <div class="attendee-avatars">
+                                                <span>👤</span><span>👤</span><span>👤</span>
+                                            </div>
+                                            <span class="attendee-count">2.4k enrolled</span>
+                                        </div>
+                                        
+                                        <button class="enroll-btn">Enroll for Free</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="screen-callout">
+                                <span class="callout-number">3</span>
+                                <p><strong>Live webinar</strong> — Calendar commitment + community = higher retention.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="final-insight">
+                        <p>💡 <strong>Key insight:</strong> Convert "applicants" to "engaged investors" before account activates. Time invested = commitment created.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 14: Summary -->
+            <div class="slide slide-14" data-slide="14">
+                <div class="slide-content full-width summary-slide-v2">
+                    <div class="slide-header centered">
+                        <span class="slide-number">14</span>
+                        <span class="slide-label">Summary</span>
+                    </div>
+                    
+                    <h2 class="summary-title-v2">Onboarding Journey Summary</h2>
+                    
+                    <!-- Target Group -->
+                    <div class="target-group-box">
+                        <div class="tg-label">TARGET GROUP</div>
+                        <div class="tg-content">
+                            <span class="tg-item">First-time investors</span>
+                            <span class="tg-divider">•</span>
+                            <span class="tg-item">18-25 years</span>
+                            <span class="tg-divider">•</span>
+                            <span class="tg-item">Tier 2/3/4 cities</span>
+                        </div>
+                        <div class="tg-motivators">
+                            <span class="motivator-label">Motivators:</span>
+                            <span>Upcoming IPOs of known brands</span>
+                            <span class="tg-divider">•</span>
+                            <span>Wealth building aspiration</span>
+                            <span class="tg-divider">•</span>
+                            <span>Peer influence</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Journey Phases - Simple -->
+                    <div class="journey-grid-v2">
+                        <div class="journey-column">
+                            <h3 class="column-title">Pre-Onboarding</h3>
+                            <ul class="simple-list">
+                                <li>Aspirational messaging — "Build wealth by investing in stocks of brands you know"</li>
+                                <li>Familiar brand logos — Paytm, Reliance, Zomato</li>
+                                <li>6-minute promise — Faster than grocery delivery</li>
+                            </ul>
+                            <div class="column-outcome">↳ User feels like an investor, not an applicant</div>
+                        </div>
+                        
+                        <div class="journey-column">
+                            <h3 class="column-title">Onboarding</h3>
+                            <ul class="simple-list">
+                                <li>CERSAI over DigiLocker — fewer breakpoints</li>
+                                <li>Micro-moments of delight — stats during loading</li>
+                                <li>₹1 UPI Intent — seamless bank verification</li>
+                                <li>Progressive disclosure — one field at a time</li>
+                                <li>Optional nominee — skip to reduce drop-off</li>
+                                <li>F&O unchecked — activate post-onboarding</li>
+                            </ul>
+                            <div class="column-outcome">↳ Compliance without feeling like a govt form</div>
+                        </div>
+                        
+                        <div class="journey-column">
+                            <h3 class="column-title">Post-Onboarding</h3>
+                            <ul class="simple-list">
+                                <li>Immediate activation — Add Money → Buy Stock</li>
+                                <li>Pre-activation orders — creates commitment</li>
+                                <li>PIN setup at the end — not the beginning</li>
+                                <li>Engagement during wait — IPOs, Watchlists, Webinars</li>
+                            </ul>
+                            <div class="column-outcome">↳ Applicant → Engaged Investor</div>
+                        </div>
+                    </div>
+                    
+                    <div class="summary-bottom-v2">
+                        <p>"Make them feel like <strong>investors</strong> from step one — not applicants."</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+                <div class="progress-fill" style="width: 50%"></div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="nav-hint">
+            <span>Click anywhere or press <kbd>→</kbd> to continue</span>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
